@@ -12,5 +12,33 @@ There are several options for how the menu can be used and displayed in the temp
     );
 
 ## Options 
+***
+default: false
 
-Brand 
+### brand 
+***
+default: false
+
+### search
+***
+default: false
+
+### inverse
+***
+default: false
+
+### container
+***
+default: false
+
+### sticky
+***
+default: false
+
+### menuLocation
+***
+default: main
+
+### nav_right
+***
+default: false
