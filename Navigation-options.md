@@ -37,6 +37,8 @@ default: false
 
 ## Actions
 
+### navbar_brand Action Hook
+
     add_action('navbar_brand', 'add_brand_to_nav', 1);
         function add_brand_to_nav() {
             $hurl = home_url('/');
@@ -45,6 +47,8 @@ default: false
 
            echo '<a id="brand" class="navbar-brand" href="'.$hurl.'"><img style="margin-top:-10px" src="'.$img.'">      </a>';
     }
+
+### navbar_right Action Hook
 
     add_action('navbar_right', 'add_btn_nav_right', 1);
         function add_btn_nav_right() {
