@@ -1,23 +1,22 @@
 There are several options for how the menu can be used and displayed in the template.
 
     $ot_navigation = new Bootstrap_Navigation(array(
-                    'brand' => 'false',
-                    'search' => 'false',
+                    'nav_left' => 'false',
+                    'nav_right' => 'false',
                     'inverse' => 'false',
                     'container' => 'false',
-                    'sticky' => 'false',
-                    'menuLocation' => 'main',
-                    'nav_right' => 'false',
+                    'sticky_top' => 'false',
+                    'menu_location' => 'main',
+                    'pos_right' => 'false',
            )
     );
 
 ## Options 
+
+### nav_left (changed from brand) 
 default: false
 
-### brand 
-default: false
-
-### search
+### nav_right (changed from search)
 default: false
 
 ### inverse
@@ -26,13 +25,13 @@ default: false
 ### container
 default: false
 
-### sticky
+### sticky_top (changed from sticky)
 default: false
 
-### menuLocation
+### menu_location (changed from menuLocation)
 default: main
 
-### nav_right
+### pos_right (changed from nav_right)
 default: false
 
 ## Actions
