@@ -54,3 +54,16 @@ default: false
             echo '<div class="navbar-right"><a class="btn btn-success navbar-btn" href="/talk-with-us/">Talk With  Us</a></div>';
     }
  
+
+## Additional Hacks
+
+### Center Menu
+
+    @media (min-width: 768px){
+        .navbar-nav{
+            margin: 0 auto;
+            display: table;
+            table-layout: fixed;
+            float:none;
+        }
+   }
