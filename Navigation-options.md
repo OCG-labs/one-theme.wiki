@@ -59,6 +59,8 @@ default: false
 
 ### Center Menu
 
+Add the following snippet to the child-theme -> style.css
+
     @media (min-width: 768px){
         .navbar-nav{
             margin: 0 auto;
@@ -66,4 +68,4 @@ default: false
             table-layout: fixed;
             float:none;
         }
-   }
+    }
