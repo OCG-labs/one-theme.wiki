@@ -1,3 +1,5 @@
+**At this time this enhanced menu is only part of the dev release**
+
 There are several options for how the menu can be used and displayed in the template.
 
     $ot_navigation = new Bootstrap_Navigation(array(
@@ -16,14 +18,22 @@ There are several options for how the menu can be used and displayed in the temp
 ### nav_left (changed from brand) 
 default: false
 
+Left "brand" area of menu this has the **nav_left** hook in it. See below on how to hook into it. 
+
 ### nav_right (changed from search)
 default: false
+
+right area of menu this has the **nav_right** hook in it. See below on how to hook into it. 
 
 ### inverse
 default: false
 
+Sets the menu to use *Bootstrap's* default inverse menu styling. See <http://getbootstrap.com/components/#navbar-inverted>
+ 
 ### container
 default: false
+
+Adds container inside the \<nav\>\</nav\>
 
 ### sticky_top (changed from sticky)
 default: false
