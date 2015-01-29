@@ -23,7 +23,7 @@ Left "brand" area of menu this has the **nav_left** hook in it. See below on how
 ### nav_right (changed from search)
 default: false
 
-right area of menu this has the **nav_right** hook in it. See below on how to hook into it. 
+Right area of menu this has the **nav_right** hook in it. See below on how to hook into it. 
 
 ### inverse
 default: false
@@ -38,11 +38,15 @@ Adds container inside the \<nav\>\</nav\>
 ### sticky_top (changed from sticky)
 default: false
 
+Sets menu to stick to top of page <http://getbootstrap.com/components/#navbar-fixed-top>
+
 ### menu_location (changed from menuLocation)
 default: main
 
 ### pos_right (changed from nav_right)
 default: false
+
+Aligns the navbar to right hand side of the container.
 
 ## Actions
 
