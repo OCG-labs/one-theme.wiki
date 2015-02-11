@@ -3,13 +3,13 @@
 There are several options for how the menu can be used and displayed in the template.
 
     $ot_navigation = new Bootstrap_Navigation(array(
-                    'nav_left' => 'false',
-                    'nav_right' => 'false',
-                    'inverse' => 'false',
-                    'container' => 'false',
-                    'sticky_top' => 'false',
+                    'nav_left' => false,
+                    'nav_right' => false,
+                    'inverse' => false,
+                    'container' => false,
+                    'sticky_top' => false,
                     'menu_location' => 'main',
-                    'pos_right' => 'false',
+                    'pos_right' => false,
            )
     );
 
