@@ -10,8 +10,6 @@
 ### Call With Arguments 
 
     args = array(
-        'nav_left' => false,
-        'nav_right' => false,
         'inverse' => false,
         'container' => false,
         'sticky_top' => false,
@@ -22,5 +20,5 @@
         $ot_navigation->menu_output();
     ?>
 
-    
+nav_left and nav_right have been removed.    
  
